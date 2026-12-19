@@ -37,7 +37,7 @@ import spotifyLogo from "./assets/work_logo/spotifyLogo.png";
 export const PersonalDetails = {
   name: "Akshay Jain",
   title: "Full Stack MERN Developer",
-  tagline: "MCA Student & Software Engineer passionate about building scalable, user-centric web applications and robust backend systems.",
+  tagline: "Final Year MCA Student & Software Engineer passionate about building scalable, user-centric web applications and robust backend systems.",
   location: "Meerut, Uttar Pradesh, India",
   phone: "+91-9568983129",
   email: "akshay.jain9568@gmail.com",
@@ -49,7 +49,7 @@ export const PersonalDetails = {
   instagram: "https://www.instagram.com/akshay_jain86/",
   twitter: "https://x.com/jain86845",
   x: "https://x.com/jain86845",
-  aboutBio: "I am a passionate Full Stack Developer and MCA student at Meerut Institute of Engineering and Technology (MIET). With a strong foundation in the MERN stack (MongoDB, Express.js, React.js, Node.js) and CS fundamentals, I build reliable, high-performance web applications focused on usability, clean architecture, and modern UX workflows. From mental health early-warning systems to enterprise workflow platforms, I love translating complex challenges into intuitive, scalable software.",
+  aboutBio: "I am a passionate Full Stack Developer and final year MCA student at Meerut Institute of Engineering and Technology (MIET). With a strong foundation in the MERN stack (MongoDB, Express.js, React.js, Node.js) and CS fundamentals, I build reliable, high-performance web applications focused on usability, clean architecture, and modern UX workflows. From mental health early-warning systems to enterprise workflow platforms, I love translating complex challenges into intuitive, scalable software.",
   stats: [
     { label: "Projects Completed", value: "10+" },
     { label: "Certifications", value: "4+" },

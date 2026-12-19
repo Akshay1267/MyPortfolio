@@ -53,7 +53,7 @@ const Footer = () => {
         </div>
 
         <p className="text-stone-500 text-sm max-w-md mb-6">
-          Full Stack MERN Developer & MCA Student at MIET Meerut. Building scalable software with intuitive user experiences.
+          Full Stack MERN Developer & Final Year MCA Student at MIET Meerut. Building scalable software with intuitive user experiences.
         </p>
 
         {/* Navigation Links */}
