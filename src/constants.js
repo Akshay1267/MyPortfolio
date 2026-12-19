@@ -491,6 +491,27 @@ export const techEvents = [
     tags: ["Google AI", "Gemini Live API", "Generative AI", "Agentic AI", "GDG", "Paytm Noida"],
     link: "https://lnkd.in/p/gU86_K5K",
     linkText: "View LinkedIn Post"
+  },
+  {
+    id: 7,
+    title: "Gemini 4 Sprints – Idea Sprints: Road to MVP",
+    category: "Hackathons",
+    role: "Participant & AI Builder",
+    organizer: "Google DeepMind, Google Cloud & GDG India",
+    date: "December 2026",
+    location: "Google Office, Gurugram",
+    status: "Completed",
+    badgeColor: "from-blue-600 to-amber-500",
+    description: "Participated in Gemini 4 Sprints – Idea Sprints: Road to MVP, organized by Google DeepMind, Google Cloud, and GDG India at the Google Office, Gurugram. Collaborated with Nikhil Kumar and Aaditya Budakoti to build Khatauni Decoder, an AI-powered assistant using Google Gemini that simplifies complex land records like Khatauni, Khasra, and Jamabandi.",
+    highlights: [
+      "Built Khatauni Decoder, an AI-powered assistant simplifying Khatauni, Khasra, and Jamabandi land records using Google Gemini",
+      "Designed features to understand ownership details, detect documentation mismatches, and generate correction application drafts",
+      "Explored AI-powered document understanding and intelligent automation for real-world challenges",
+      "Collaborated with teammates Nikhil Kumar and Aaditya Budakoti through ideation, problem-solving, and MVP development"
+    ],
+    tags: ["Gemini 4 Sprints", "Google Gemini", "Google DeepMind", "Google Cloud", "GDG India", "Khatauni Decoder", "Build with AI"],
+    link: "https://lnkd.in/p/gZSY9Bw8",
+    linkText: "View LinkedIn Post"
   }
 ];
 
