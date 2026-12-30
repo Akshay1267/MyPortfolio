@@ -41,7 +41,7 @@ export const PersonalDetails = {
   location: "Meerut, Uttar Pradesh, India",
   phone: "+91-9568983129",
   email: "akshay.jain9568@gmail.com",
-  resumeUrl: "https://drive.google.com/file/d/1CgwK0irKR0T4Oh79Yo6E98if6SlblSdo/view?usp=sharing",
+  resumeUrl: "https://drive.google.com/file/d/1p4gETBC5qwazGt7AFY1-w-sl8W0KaD5F/view?usp=sharing",
   linkedin: "https://www.linkedin.com/in/akshay-jain-8816252a5/",
   github: "https://github.com/Akshay1267",
   leetcode: "https://leetcode.com/u/Mvq3wZAa8G/",
